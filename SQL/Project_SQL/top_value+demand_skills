@@ -1,0 +1,22 @@
+SELECT 
+sk.skill_id,
+sk.skills,
+COUNT(*) AS skill_demand,
+ROUND(AVG(jb.salary_year_avg),2) AS skill_avg_value
+FROM 
+skills_dim as sk
+INNER JOIN skills_job_dim as sj
+ON sk.skill_id = sj.skill_id
+INNER JOIN job_postings_fact as jb
+ON jb.job_id = sj.job_id
+WHERE 
+jb.job_title_short = 'Data Analyst'
+AND jb.salary_year_avg IS NOT NULL
+AND job_work_from_home = True 
+GROUP BY 
+sk.skill_id
+HAVING
+COUNT(*) > 10
+ORDER BY 
+skill_avg_value DESC,
+skill_demand DESC
