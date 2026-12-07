@@ -1,0 +1,10 @@
+[33m4f1b4a9[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Initial commit
+ .gitignore                         |  1 [32m+[m
+ SQL/.gitignore                     |  0
+ SQL/.vscode/settings.json          | 24 [32m+++++++++++++++[m
+ SQL/SQL_load/1_create_database.sql |  3 [32m++[m
+ SQL/SQL_load/2_create_tables.sql   | 60 [32m++++++++++++++++++++++++++++++++++++++[m
+ SQL/SQL_load/3_modify_tables.sql   | 46 [32m+++++++++++++++++++++++++++++[m
+ SQL/adem_sql.session.sql           |  0
+ SQL/sql11/sql                      |  1 [32m+[m
+ 8 files changed, 135 insertions(+)
